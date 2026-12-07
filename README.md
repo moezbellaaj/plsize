@@ -23,7 +23,7 @@ Two modes: **Required size** (before data collection) and **Evaluate a sample** 
 - 2,136 automated interface tests (French 956, English 963, language switch 217) and 150 French/English result comparisons, 0 failures (Chromium, Playwright).
 - Monte Carlo simulations of the actual power (exploratory).
 
-Details are in `validation/Validation PLSize v1.0.xlsx`.
+Details are in `Validation PLSize v1.0.xlsx`.
 
 ## How to cite
 
@@ -33,14 +33,18 @@ Please also cite the methods you report (e.g., Kock & Hadaya, 2018; Cohen, 1992)
 
 ## Repository contents
 
-| Path | Content |
+| File | Content |
 |---|---|
 | `index.html` | The tool: a single self-contained bilingual file with embedded fonts |
-| `src/source-fr.html` | French source (the only file to edit) |
-| `src/make_en.py` | Builds the English version through checked replacements |
-| `src/build_bi.py` | Assembles the bilingual file with the FR \| EN switch |
-| `tests/` | Playwright test suites (both languages, language switch, parity) and the reference calculator `stats.js` |
-| `validation/` | Validation workbook, recalculation, G*Power and simulation scripts |
+| `source-fr.html` | French source (the only file to edit) |
+| `make_en.py` | Builds the English version through checked replacements |
+| `build_bi.py` | Assembles the bilingual file with the FR \| EN switch |
+| `test12_*.py`, `testchart_*.py`, `testtables_*.py`, `testover_*.py`, `inputs_*.py`, `test_lang.py`, `parity_bi.py` | Playwright test suites (French and English versions, language switch, French/English parity) |
+| `stats.js` | Independent reference calculator used by the tests |
+| `Validation PLSize v1.0.xlsx` | Validation workbook |
+| `compare.py`, `build_xlsx.py`, `verifier_puissance.py` | Recalculation and workbook scripts |
+| `gpower.json`, `gpower_tool.json` | Cases checked in G*Power 3.1.9.7 |
+| `simulation_pls_sem.py`, `resultats_simulations.json` | Monte Carlo simulations and their results |
 
 The scripts were written for the author's working environment: adapt the absolute paths before running them.
 

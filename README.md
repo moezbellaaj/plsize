@@ -56,7 +56,7 @@ The scripts were written for the author's working environment: adapt the absolut
 
 ## Author
 
-Prof. Moez Bellaaj, Professor of Marketing, Institut Supérieur d'Administration des Affaires de Sfax (ISAAS), University of Sfax, Tunisia — moez.bellaaj@isaas.usf.tn
+Prof. Moez Bellaaj, Professor of Marketing, Institut Supérieur d'Administration des Affaires de Sfax (ISAAS), University of Sfax, Tunisia — moez.bellaaj@isaas.usf.tn — ORCID: [0000-0001-7149-5109](https://orcid.org/0000-0001-7149-5109)
 
 **Use of AI:** the code and computations were produced with the assistance of Claude (Anthropic); three critical reviews were conducted with ChatGPT (OpenAI). Every result was checked by independent recalculation and compared with published values.
 

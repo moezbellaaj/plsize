@@ -3,8 +3,11 @@ message: "If you use PLSize, please cite it as below. / Si vous utilisez PLSize,
 type: software
 title: "PLSize: Sample size for PLS-SEM"
 version: "1.0"
-date-released: 2026-12-07
+doi: 10.6084/m9.figshare.35253841
+date-released: 2026-12-08
 license: GPL-3.0-only
+repository-code: "https://github.com/moezbellaaj/plsize"
+url: "https://plsize.moez-bellaaj.workers.dev"
 authors:
   - family-names: Bellaaj
     given-names: Moez

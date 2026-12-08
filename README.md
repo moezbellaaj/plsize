@@ -1,5 +1,7 @@
 # PLSize: Sample size for PLS-SEM
 
+[![DOI](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35253841-blue)](https://doi.org/10.6084/m9.figshare.35253841)
+
 **PLSize** is a free, open-source and bilingual (English | French) web tool that computes the minimum sample size for PLS-SEM studies. It presents three published methods side by side, without imposing any one of them, and writes a neutral justification paragraph ready to use in a thesis or an article.
 
 - **Use it online:** *official address to be added after publication*
@@ -27,7 +29,7 @@ Details are in `Validation PLSize v1.0.xlsx`.
 
 ## How to cite
 
-Bellaaj, M. (2026). *PLSize: Sample size for PLS-SEM* (Version 1.0) [Computer software].
+Bellaaj, M. (2026). *PLSize: Sample size for PLS-SEM* (Version 1.0) [Computer software]. Figshare. https://doi.org/10.6084/m9.figshare.35253841
 
 Please also cite the methods you report (e.g., Kock & Hadaya, 2018; Cohen, 1992). GitHub's "Cite this repository" button uses `CITATION.cff`.
 
@@ -67,5 +69,5 @@ Prof. Moez Bellaaj, Professor of Marketing, Institut Supérieur d'Administration
 **PLSize** est un outil web gratuit, libre et bilingue (français | anglais) qui calcule la taille d'échantillon minimale en PLS-SEM. Il présente trois méthodes publiées côte à côte (inverse de la racine carrée, analyse de puissance, règle des 10 fois) et rédige un paragraphe de justification neutre.
 
 - **Hors connexion :** téléchargez `index.html` et ouvrez-le dans un navigateur récent. Aucune installation, aucune donnée transmise.
-- **Pour citer :** Bellaaj, M. (2026). *PLSize : taille d'échantillon en PLS-SEM* (Version 1.0) [Logiciel].
+- **Pour citer :** Bellaaj, M. (2026). *PLSize : taille d'échantillon en PLS-SEM* (Version 1.0) [Logiciel]. Figshare. https://doi.org/10.6084/m9.figshare.35253841
 - **Licence :** code sous GNU GPL version 3 ; polices sous SIL Open Font License 1.1. Une version modifiée doit rester sous GPL-3.0 et porter un autre nom (voir `NOTICE.md`).

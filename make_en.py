@@ -53,8 +53,8 @@ R("<p><b>Usage de l'IA</b> : le code et les calculs ont été produits avec l'as
 R('<p><b>Contact</b> : <a href="mailto:moez.bellaaj@isaas.usf.tn">moez.bellaaj@isaas.usf.tn</a> (en précisant la version utilisée).</p>',
   '<p><b>Contact</b>: <a href="mailto:moez.bellaaj@isaas.usf.tn">moez.bellaaj@isaas.usf.tn</a> (please mention the version used).</p>')
 R('<p class="ct">Pour citer PLSize</p>', '<p class="ct">How to cite PLSize</p>')
-R("<p class=\"cit\">Bellaaj, M. (2026). <i>PLSize : taille d'échantillon en PLS-SEM</i> (Version 1.0) [Logiciel].</p>",
-  '<p class="cit">Bellaaj, M. (2026). <i>PLSize: Sample size for PLS-SEM</i> (Version 1.0) [Computer software].</p>')
+R("<p class=\"cit\">Bellaaj, M. (2026). <i>PLSize : taille d'échantillon en PLS-SEM</i> (Version 1.0) [Logiciel]. Figshare. <a href=\"https://doi.org/10.6084/m9.figshare.35253841\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.6084/m9.figshare.35253841</a></p>",
+  '<p class="cit">Bellaaj, M. (2026). <i>PLSize: Sample size for PLS-SEM</i> (Version 1.0) [Computer software]. Figshare. <a href="https://doi.org/10.6084/m9.figshare.35253841" target="_blank" rel="noopener">https://doi.org/10.6084/m9.figshare.35253841</a></p>')
 R('<p class="terms">En plus de PLSize, citez les méthodes utilisées (par exemple Kock et Hadaya, 2018 ; Cohen, 1992) ; le paragraphe de justification les mentionne déjà.</p>',
   '<p class="terms">In addition to PLSize, cite the methods used (e.g., Kock &amp; Hadaya, 2018; Cohen, 1992); the justification paragraph already mentions them.</p>')
 R("<p class=\"ct\">Conditions d'utilisation</p>", '<p class="ct">Terms of use</p>')

@@ -82,8 +82,8 @@ with sync_playwright() as p:
         check(f'{l} : aucun texte de l autre langue', [t for t in other if t in body], [])
         pg.click('#refOpen'); pg.wait_for_timeout(150)
         cit = pg.inner_text('#refDlg .cit')
-        check(f'{l} : citation', cit, {'fr': "Bellaaj, M. (2026). PLSize : taille d'échantillon en PLS-SEM (Version 1.0) [Logiciel].",
-                                         'en': 'Bellaaj, M. (2026). PLSize: Sample size for PLS-SEM (Version 1.0) [Computer software].'}[l])
+        check(f'{l} : citation', cit, {'fr': "Bellaaj, M. (2026). PLSize : taille d'échantillon en PLS-SEM (Version 1.0) [Logiciel]. Figshare. https://doi.org/10.6084/m9.figshare.35253841",
+                                         'en': 'Bellaaj, M. (2026). PLSize: Sample size for PLS-SEM (Version 1.0) [Computer software]. Figshare. https://doi.org/10.6084/m9.figshare.35253841'}[l])
         check(f'{l} : 8 références', pg.locator('#refDlg .refs li').count(), 8)
         pg.keyboard.press('Escape')
         pg.click('.lsw [aria-pressed="true"]'); pg.wait_for_timeout(300)

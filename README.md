@@ -4,7 +4,7 @@
 
 **PLSize** is a free, open-source and bilingual (English | French) web tool that computes the minimum sample size for PLS-SEM studies. It presents three published methods side by side, without imposing any one of them, and writes a neutral justification paragraph ready to use in a thesis or an article.
 
-- **Use it online:** *official address to be added after publication*
+- **Use it online:** https://plsize.moez-bellaaj.workers.dev
 - **Use it offline:** download `index.html` and open it in any recent browser. No installation, no internet connection, no data sent anywhere.
 
 ## Methods
@@ -68,6 +68,7 @@ Prof. Moez Bellaaj, Professor of Marketing, Institut Supérieur d'Administration
 
 **PLSize** est un outil web gratuit, libre et bilingue (français | anglais) qui calcule la taille d'échantillon minimale en PLS-SEM. Il présente trois méthodes publiées côte à côte (inverse de la racine carrée, analyse de puissance, règle des 10 fois) et rédige un paragraphe de justification neutre.
 
+- **En ligne :** https://plsize.moez-bellaaj.workers.dev
 - **Hors connexion :** téléchargez `index.html` et ouvrez-le dans un navigateur récent. Aucune installation, aucune donnée transmise.
 - **Pour citer :** Bellaaj, M. (2026). *PLSize : taille d'échantillon en PLS-SEM* (Version 1.0) [Logiciel]. Figshare. https://doi.org/10.6084/m9.figshare.35253841
 - **Licence :** code sous GNU GPL version 3 ; polices sous SIL Open Font License 1.1. Une version modifiée doit rester sous GPL-3.0 et porter un autre nom (voir `NOTICE.md`).
